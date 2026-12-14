@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toko Kue Manis Rasa - Kue Segar Dibuat Setiap Pagi</title>
+<meta name="description" content="Toko kue lokal dengan harga bersahabat, bahan berkualitas, dan pelayanan cepat. Pesan langsung via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--merah:#c8261e;--merah-tua:#9b1c16;--kuning:#f6b400;--krem:#fff6e3;--krem2:#fdebc8;--teks:#2b1a14;--abu:#6b5a52;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Figtree',system-ui,sans-serif;color:var(--teks);background:var(--krem);line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.15;font-weight:800}
+img{max-width:100%;display:block;background:var(--krem2)}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:8px}
+.sub{color:var(--abu);margin-bottom:32px;max-width:52ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:17px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-merah{background:var(--merah);color:#fff}
+.btn-merah:hover{background:var(--merah-tua)}
+.btn-wa{background:var(--wa);color:#0b3d1d}
+.btn-wa:hover{background:#1fb858}
+.btn-garis{border-color:#fff;color:#fff}
+.btn-garis:hover{background:#fff;color:var(--merah)}
+:focus-visible{outline:3px solid var(--kuning);outline-offset:2px}
+
+/* Hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;background:#3a1510 url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1400&q=70') center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(43,10,6,.92) 15%,rgba(43,10,6,.35) 70%)}
+.hero .wrap{position:relative;padding-bottom:56px;padding-top:120px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.badge{background:var(--kuning);color:var(--teks);font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
+.badge.putih{background:rgba(255,255,255,.18);color:#fff;backdrop-filter:blur(4px)}
+.hero h1{font-size:clamp(34px,8vw,64px);max-width:16ch;margin-bottom:16px}
+.hero p{font-size:18px;max-width:46ch;margin-bottom:28px;color:#ffeccc}
+.aksi{display:flex;flex-wrap:wrap;gap:12px}
+.aksi .btn{flex:1 1 200px}
+
+/* Keunggulan */
+.kartu3{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.unggul{background:#fff;border-radius:18px;padding:28px;border-top:5px solid var(--kuning)}
+.unggul .ikon{font-size:34px;margin-bottom:10px}
+.unggul h3{font-size:22px;margin-bottom:6px}
+.unggul p{color:var(--abu)}
+
+/* Katalog */
+.katalog{background:var(--krem2)}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.produk{background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.produk img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.produk .isi{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.produk h3{font-size:20px}
+.produk .desk{color:var(--abu);font-size:15px;flex:1}
+.harga{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:24px;color:var(--merah);margin:6px 0 10px}
+.produk .btn{width:100%}
+
+/* Testimoni */
+.testi{background:#fff;border-radius:18px;padding:26px;border:1px solid var(--krem2)}
+.testi .bintang{color:var(--kuning);font-size:20px;letter-spacing:2px}
+.testi p{margin:10px 0 18px}
+.orang{display:flex;align-items:center;gap:12px}
+.orang img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.orang b{display:block}
+.orang span{font-size:14px;color:var(--abu)}
+
+/* Lokasi */
+.lokasi{background:var(--merah);color:#fff}
+.lokasi .sub{color:#ffd9d6}
+.lok-grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}
+.lok-box{background:rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.lok-box h3{font-size:20px;margin-bottom:10px}
+.jam{list-style:none}
+.jam li{display:flex;justify-content:space-between;gap:16px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.lokasi .btn-maps{background:var(--kuning);color:var(--teks);margin-top:18px;width:100%}
+
+/* Footer */
+footer{background:#2b0a06;color:#f3d9b9;padding:48px 0 110px}
+footer .f-grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+footer h3{color:#fff;font-size:20px;margin-bottom:8px}
+footer a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.copy{margin-top:32px;font-size:14px;opacity:.7}
+
+/* WA melayang */
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:10px;background:var(--wa);color:#0b3d1d;font-weight:700;text-decoration:none;min-height:60px;padding:0 22px 0 18px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.wa-float svg{width:30px;height:30px;fill:#0b3d1d}
+@media (max-width:480px){.wa-float span{display:none}.wa-float{width:64px;height:64px;padding:0;justify-content:center}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!--
+  CARA GANTI DATA TOKO: edit blok "TOKO" di bagian <script> paling bawah.
+  Nama, WA, alamat, jam buka, dan produk akan terisi otomatis.
+-->
+
+<header class="hero" id="atas">
+  <div class="wrap">
+    <div class="badges">
+      <span class="badge">Buka Setiap Hari</span>
+      <span class="badge putih">★ 4.9 dari ratusan pelanggan</span>
+    </div>
+    <h1><span data-isi="nama"></span> - <span data-isi="keunggulan"></span></h1>
+    <p>Kue enak untuk ulang tahun, arisan, hantaran, atau sekadar teman ngopi. Dibuat dari bahan pilihan, dikemas rapi.</p>
+    <div class="aksi">
+      <a class="btn btn-merah" href="#katalog">Lihat Katalog</a>
+      <a class="btn btn-wa" data-wa="Halo, saya mau tanya-tanya produk di toko Anda." target="_blank" rel="noopener">Chat WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Kenapa Pilih Kami?</h2>
+    <p class="sub">Tiga alasan pelanggan kami kembali lagi dan lagi.</p>
+    <div class="kartu3">
+      <div class="unggul"><div class="ikon">💰</div><h3>Harga Bersahabat</h3><p>Harga jujur dan pas di kantong. Tersedia paket hemat untuk pesanan dalam jumlah banyak.</p></div>
+      <div class="unggul"><div class="ikon">🏅</div><h3>Kualitas Terjamin</h3><p>Dibuat setiap hari dengan bahan segar pilihan. Rasa tidak enak? Kami ganti.</p></div>
+      <div class="unggul"><div class="ikon">⚡</div><h3>Pelayanan Cepat</h3><p>Chat dibalas cepat, pesanan disiapkan tepat waktu. Tersedia antar untuk area sekitar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="katalog" id="katalog">
+  <div class="wrap">
+    <h2>Produk Terlaris</h2>
+    <p class="sub">Pilihan favorit pelanggan. Klik tombol untuk memesan langsung lewat WhatsApp.</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Kata Pelanggan Kami</h2>
+    <p class="sub">Cerita asli dari mereka yang sudah mencoba.</p>
+    <div class="kartu3">
+      <div class="testi"><div class="bintang">★★★★★</div><p>Pesan kue ulang tahun anak dadakan, tetap jadi tepat waktu dan rasanya enak banget. Semua tamu tanya belinya di mana.</p><div class="orang"><img loading="lazy" alt="Foto Ibu Rina" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&h=120&q=60"><div><b>Rina Susanti</b><span>Pelanggan arisan</span></div></div></div>
+      <div class="testi"><div class="bintang">★★★★★</div><p>Harganya ramah, porsinya pas, dan kemasannya rapi. Sudah langganan buat hantaran kantor setiap bulan.</p><div class="orang"><img loading="lazy" alt="Foto Bapak Andi" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=60"><div><b>Andi Pratama</b><span>Staf kantor</span></div></div></div>
+      <div class="testi"><div class="bintang">★★★★★</div><p>Adminnya ramah dan fast respon. Kue tidak terlalu manis, pas banget buat keluarga saya.</p><div class="orang"><img loading="lazy" alt="Foto Ibu Dewi" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&h=120&q=60"><div><b>Dewi Lestari</b><span>Ibu rumah tangga</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="lokasi" id="lokasi">
+  <div class="wrap">
+    <h2>Kunjungi Toko Kami</h2>
+    <p class="sub">Mampir langsung, atau pesan dulu lewat WhatsApp biar tidak kehabisan.</p>
+    <div class="lok-grid">
+      <div class="lok-box">
+        <h3>Alamat</h3>
+        <p data-isi="alamat"></p>
+        <a class="btn btn-maps" id="maps" target="_blank" rel="noopener">Lihat di Google Maps</a>
+      </div>
+      <div class="lok-box">
+        <h3>Jam Buka</h3>
+        <ul class="jam" id="jam"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div><h3 data-isi="nama"></h3><p data-isi="keunggulan"></p></div>
+      <div><h3>Hubungi Kami</h3><p>WhatsApp: <a data-wa="Halo, saya mau pesan." target="_blank" rel="noopener" id="f-wa"></a></p><p>Instagram: <a id="f-ig" target="_blank" rel="noopener"></a></p></div>
+      <div><h3>Jam Buka</h3><p data-isi="jamRingkas"></p></div>
+    </div>
+    <p class="copy">© <span id="thn"></span> <span data-isi="nama"></span>. Semua hak dilindungi.</p>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa="Halo, saya mau pesan." target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.12c-.25.69-1.45 1.32-2 1.37-.51.05-1.15.07-1.85-.12-.43-.13-.98-.32-1.69-.62-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.2-1.6-1.2-3.05s.76-2.16 1.03-2.46c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.91 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.4z"/></svg>
+  <span>Chat WhatsApp</span>
+</a>
+
+<script>
+/* ====== EDIT DATA TOKO DI SINI ====== */
+const TOKO = {
+  nama: "Toko Kue Manis Rasa",
+  keunggulan: "Kue Segar Dibuat Setiap Pagi",
+  wa: "6281234567890",              // pakai awalan 62, tanpa 0 / tanda +
+  instagram: "manisrasa.kue",       // tanpa @
+  alamat: "Jl. Melati No. 12, Kelurahan Sukamaju, Kecamatan Sukasari, Kota Bandung 40164 (dekat Pasar Sukamaju)",
+  maps: "https://www.google.com/maps/search/?api=1&query=Jl.+Melati+No.+12+Bandung",
+  jam: [["Senin - Jumat","07.00 - 20.00"],["Sabtu - Minggu","07.00 - 21.00"],["Hari libur nasional","08.00 - 18.00"]],
+  jamRingkas: "Setiap hari, mulai pukul 07.00 WIB",
+  produk: [
+    {nama:"Brownies Cokelat Premium", desk:"Lembut, fudgy, cokelat pekat. Ukuran 20x20 cm.", harga:65000, foto:"photo-1606313564200-e75d5e30476c"},
+    {nama:"Kue Ulang Tahun Custom", desk:"Bisa request tema dan tulisan. Ukuran 18 cm.", harga:185000, foto:"photo-1578985545062-69928b1d9587"},
+    {nama:"Cupcake Isi 6", desk:"Aneka topping, pas untuk acara kecil.", harga:55000, foto:"photo-1426869884541-df7117556757"},
+    {nama:"Red Velvet Cake", desk:"Krim keju lembut, tidak terlalu manis.", harga:150000, foto:"photo-1586788680434-30d324b2d46f"},
+    {nama:"Donat Mini Isi 12", desk:"Empuk dan wangi, aneka rasa.", harga:48000, foto:"photo-1551024601-bec78aea704b"},
+    {nama:"Roti Sobek Keju Cokelat", desk:"Roti lembut isi melimpah, favorit sarapan.", harga:35000, foto:"photo-1509440159596-0249088772ff"}
+  ]
+};
+/* ===================================== */
+
+const rp = n => "Rp" + n.toLocaleString("id-ID");
+const wa = t => "https://wa.me/" + TOKO.wa + "?text=" + encodeURIComponent(t);
+
+document.querySelectorAll("[data-isi]").forEach(e => {
+  e.textContent = TOKO[e.dataset.isi];
+});
+document.querySelectorAll("[data-wa]").forEach(e => {
+  e.href = wa(e.dataset.wa);
+  if (e.classList.contains("btn")) e.insertAdjacentHTML("afterbegin", "💬");
+});
+document.title = TOKO.nama + " - " + TOKO.keunggulan;
+document.getElementById("f-wa").textContent = "+" + TOKO.wa;
+const ig = document.getElementById("f-ig");
+ig.textContent = "@" + TOKO.instagram;
+ig.href = "https://instagram.com/" + TOKO.instagram;
+document.getElementById("maps").href = TOKO.maps;
+document.getElementById("thn").textContent = new Date().getFullYear();
+document.getElementById("jam").innerHTML = TOKO.jam.map(j => `<li><span>${j[0]}</span><b>${j[1]}</b></li>`).join("");
+
+document.getElementById("grid").innerHTML = TOKO.produk.map(p => `
+  <article class="produk">
+    <img loading="lazy" width="600" height="450" alt="${p.nama}" src="https://images.unsplash.com/${p.foto}?auto=format&fit=crop&w=600&h=450&q=65">
+    <div class="isi">
+      <h3>${p.nama}</h3>
+      <p class="desk">${p.desk}</p>
+      <div class="harga">${rp(p.harga)}</div>
+      <a class="btn btn-wa" target="_blank" rel="noopener" href="${wa("Halo, saya mau pesan " + p.nama + " (" + rp(p.harga) + ")")}">💬 Pesan via WA</a>
+    </div>
+  </article>`).join("");
+</script>
+</body>
+</html>
